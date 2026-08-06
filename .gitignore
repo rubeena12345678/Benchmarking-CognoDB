@@ -1,0 +1,95 @@
+############################
+# Maven
+############################
+target/
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+############################
+# Maven Wrapper
+############################
+!.mvn/wrapper/maven-wrapper.jar
+
+############################
+# Kotlin
+############################
+.kotlin
+
+############################
+# IntelliJ IDEA
+############################
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+############################
+# Eclipse
+############################
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache
+
+############################
+# NetBeans
+############################
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+############################
+# VS Code
+############################
+.vscode/
+
+############################
+# macOS
+############################
+.DS_Store
+
+############################
+# Windows
+############################
+Thumbs.db
+Desktop.ini
+
+############################
+# Environment Variables
+############################
+.env
+
+############################
+# Generated Kuzu Databases
+############################
+kuzu-benchmark/
+kuzu-benchmark
+kuzu-benchmark.lock
+
+kuzu-db/
+kuzu-db
+kuzu-db.lock
+
+############################
+# Generated CSVs
+############################
+kuzu-data/
+
+############################
+# Logs
+############################
+*.log
+
+############################
+# Generated Benchmark Files
+############################
+benchmark-results/
